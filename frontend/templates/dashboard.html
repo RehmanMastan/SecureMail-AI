@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | SecureMail AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">🛡 SecureMail AI</div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="{{ url_for('auth.logout') }}" class="btn">Logout</a>
+        </div>
+
+    </nav>
+
+    <section class="dashboard-welcome">
+
+        <h1>Welcome, {{ session.get('user_name') }}!</h1>
+
+        <p>Your email security dashboard is ready.</p>
+
+    </section>
+
+    <section class="section">
+
+        <h2>Security Overview</h2>
+
+        <p class="section-subtitle">
+            Your personal email protection workspace.
+        </p>
+
+        <div class="features">
+
+            <div class="feature-card">
+                <div class="feature-icon">📧</div>
+                <h3>Email Scanner</h3>
+                <p>Analyse suspicious email messages.</p>
+                <a href="/scan" class="btn">Scan Email</a>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🎣</div>
+                <h3>Phishing Detection</h3>
+                <p>Identify potentially fraudulent emails.</p>
+                <span>Coming soon</span>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📊</div>
+                <h3>Analysis History</h3>
+                <p>Review previous email security reports.</p>
+                <span>Coming soon</span>
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+</html>

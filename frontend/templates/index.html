@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SecureMail AI | Email Threat Detection</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+        <div class="logo">
+            🛡 SecureMail AI
+        </div>
+
+        <div class="nav-links">
+            <a href="{{ url_for('home') }}">Home</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+
+            <a href="{{ url_for('auth.register') }}" class="btn">
+                Get Started
+            </a>
+        </div>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="tag">
+                AI POWERED CYBERSECURITY
+            </span>
+
+            <h1>
+                Protect Your Inbox With
+                <span>Artificial Intelligence</span>
+            </h1>
+
+            <p>
+                SecureMail AI uses Machine Learning and advanced
+                threat analysis to identify spam, phishing and
+                suspicious email activities.
+            </p>
+
+            <a href="#features" class="btn">
+                Explore the Platform →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Features Section -->
+    <section class="section" id="features">
+
+        <h2>Our Security Features</h2>
+
+        <p class="section-subtitle">
+            Intelligent protection for your digital communication.
+        </p>
+
+        <div class="features">
+
+            <div class="feature-card">
+                <div class="feature-icon">🤖</div>
+                <h3>AI Spam Detection</h3>
+                <p>
+                    Machine Learning analyses email content
+                    and identifies unwanted messages.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🎣</div>
+                <h3>Phishing Detection</h3>
+                <p>
+                    Identify suspicious email patterns
+                    and potentially fraudulent messages.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🔗</div>
+                <h3>URL Threat Analysis</h3>
+                <p>
+                    Analyse links inside emails and
+                    identify potentially dangerous URLs.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">☁️</div>
+                <h3>Cloud Integration</h3>
+                <p>
+                    Store user analysis history securely
+                    using cloud database services.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📊</div>
+                <h3>Threat Analytics</h3>
+                <p>
+                    Visualize email scanning statistics
+                    and threat detection results.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🔐</div>
+                <h3>Secure Authentication</h3>
+                <p>
+                    Protect user accounts with secure
+                    authentication mechanisms.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section class="cta" id="about">
+
+        <h2>Intelligent Email Protection</h2>
+
+        <p>
+            Combining Artificial Intelligence, Cloud Computing
+            and Cybersecurity in one platform.
+        </p>
+
+        <a href="#get-started" class="btn">
+            Learn More
+        </a>
+
+    </section>
+
+
+    <!-- Get Started Section -->
+    <section class="cta" id="get-started">
+
+        <h2>Ready to Secure Your Emails?</h2>
+
+        <p>
+            Protect your inbox with intelligent email
+            threat detection.
+        </p>
+
+        <a href="{{ url_for('auth.register') }}" class="btn">
+            Create Your Account →
+        </a>
+
+        <a href="{{ url_for('auth.login') }}" class="btn">
+            Login to SecureMail AI
+        </a>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <p>
+            © <span id="year"></span> SecureMail AI.
+            AI-Powered Email Threat Detection System.
+        </p>
+
+    </footer>
+
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+
+</body>
+</html>
